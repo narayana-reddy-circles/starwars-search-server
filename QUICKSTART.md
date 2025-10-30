@@ -62,12 +62,12 @@ query DarthMaulTest {
       ],
       "vehicles": [
         {
-          "name": "FC-20 speeder bike",
+          "name": "Sith speeder",
           "model": "FC-20 speeder bike",
-          "manufacturer": "Aratech Repulsor Company"
+          "manufacturer": "Razalon"
         }
       ],
-      "searchedAt": "2025-10-30T..."
+      "searchedAt": "2025-10-30T12:31:44+05:30"
     }
   }
 }
