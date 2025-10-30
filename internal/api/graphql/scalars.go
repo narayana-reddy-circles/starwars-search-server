@@ -22,4 +22,3 @@ func UnmarshalTime(v interface{}) (time.Time, error) {
 	}
 	return time.Time{}, fmt.Errorf("time should be RFC3339 formatted string")
 }
-

@@ -209,4 +209,3 @@ func TestService_SaveSearchResult_SaveError(t *testing.T) {
 	mockClient.AssertExpectations(t)
 	mockRepo.AssertExpectations(t)
 }
-

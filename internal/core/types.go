@@ -24,4 +24,3 @@ type Vehicle struct {
 	Model        string
 	Manufacturer string
 }
-

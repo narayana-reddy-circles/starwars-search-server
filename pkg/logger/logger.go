@@ -28,4 +28,3 @@ func Fatal(format string, v ...interface{}) {
 	errorLogger.Output(2, fmt.Sprintf(format, v...))
 	os.Exit(1)
 }
-

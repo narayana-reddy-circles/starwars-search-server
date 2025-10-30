@@ -61,4 +61,3 @@ func main() {
 		logger.Fatal("Failed to start server: %v", err)
 	}
 }
-

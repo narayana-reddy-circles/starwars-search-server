@@ -65,4 +65,3 @@ type VehicleResponse struct {
 	Edited               string   `json:"edited"`
 	URL                  string   `json:"url"`
 }
-

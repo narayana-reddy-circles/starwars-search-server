@@ -51,4 +51,3 @@ func (s *Service) SaveSearchResult(ctx context.Context, name string) (*Character
 
 	return result, nil
 }
-

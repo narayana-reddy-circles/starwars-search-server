@@ -13,4 +13,3 @@ type Repository interface {
 	GetAllSearchResults(ctx context.Context) ([]*CharacterResult, error)
 	GetSearchResultByName(ctx context.Context, name string) (*CharacterResult, error)
 }
-

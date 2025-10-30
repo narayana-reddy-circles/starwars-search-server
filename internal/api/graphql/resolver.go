@@ -13,4 +13,3 @@ func NewResolver(service *core.Service) *Resolver {
 		service: service,
 	}
 }
-

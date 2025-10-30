@@ -372,7 +372,7 @@ func TestSQLiteRepository_GetAllSearchResults_EmptyDatabase(t *testing.T) {
 func TestRunMigrations_SuccessfullyAppliesAllNewMigrations(t *testing.T) {
 	// Create a temporary directory for migrations
 	tmpDir := t.TempDir()
-	
+
 	// Create a test migration file
 	migrationContent := `CREATE TABLE test_table (id INTEGER PRIMARY KEY, name TEXT);`
 	migrationFile := fmt.Sprintf("%s/001_test_migration.up.sql", tmpDir)
@@ -438,7 +438,7 @@ func TestRunMigrations_SuccessfullyAppliesAllNewMigrations(t *testing.T) {
 
 func TestRunMigrations_SkipsAlreadyAppliedMigrations(t *testing.T) {
 	tmpDir := t.TempDir()
-	
+
 	// Create initial migration
 	migrationContent := `CREATE TABLE test_table (id INTEGER PRIMARY KEY);`
 	err := os.WriteFile(fmt.Sprintf("%s/001_initial.up.sql", tmpDir), []byte(migrationContent), 0644)
@@ -544,7 +544,7 @@ func TestSaveSearchResult_RollsBackWhenContextCanceled(t *testing.T) {
 	defer cleanup()
 
 	repo := NewSQLiteRepository(db)
-	
+
 	// Create a context that's already canceled
 	ctx, cancel := context.WithCancel(context.Background())
 	cancel() // Cancel immediately

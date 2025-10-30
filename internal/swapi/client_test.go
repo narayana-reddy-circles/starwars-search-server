@@ -262,4 +262,3 @@ func TestClient_SearchCharacter_ServerError(t *testing.T) {
 	require.Error(t, err)
 	assert.Contains(t, err.Error(), "failed to search people")
 }
-
