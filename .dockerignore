@@ -1,0 +1,29 @@
+# Ignore build artifacts
+bin/
+*.db
+
+# Ignore test files
+*_test.go
+
+# Ignore git
+.git
+.gitignore
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore documentation
+*.md
+!README.md
+
+# Ignore Docker files
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Ignore data directory
+data/
+
