@@ -1,0 +1,39 @@
+type Film {
+  title: String!
+  episodeId: Int!
+  releaseDate: String!
+}
+
+type Vehicle {
+  name: String!
+  model: String!
+  manufacturer: String!
+}
+
+type CharacterResult {
+  id: ID!
+  characterName: String!
+  films: [Film!]!
+  vehicles: [Vehicle!]!
+  searchedAt: String!
+}
+
+type Query {
+  """
+  Search for a Star Wars character by name and retrieve their films and vehicles
+  """
+  searchCharacter(name: String!): CharacterResult!
+  
+  """
+  Get all previously saved search results from the database
+  """
+  getSavedResults: [CharacterResult!]!
+}
+
+type Mutation {
+  """
+  Save a search result to the database (performs a search first)
+  """
+  saveSearchResult(name: String!): CharacterResult!
+}
+
