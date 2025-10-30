@@ -1,0 +1,43 @@
+# GraphQL schema location
+schema:
+  - internal/api/graphql/*.graphqls
+
+# Where should the generated server code go?
+exec:
+  filename: internal/api/graphql/generated.go
+  package: graphql
+
+# Where should the generated models go?
+model:
+  filename: internal/api/graphql/models_gen.go
+  package: graphql
+
+# Where should the resolver implementations go?
+resolver:
+  layout: follow-schema
+  dir: internal/api/graphql
+  package: graphql
+  filename_template: "{name}.resolvers.go"
+
+# Optional: Configure custom scalar types
+models:
+  ID:
+    model:
+      - github.com/99designs/gqlgen/graphql.ID
+      - github.com/99designs/gqlgen/graphql.Int
+      - github.com/99designs/gqlgen/graphql.Int64
+      - github.com/99designs/gqlgen/graphql.Int32
+  Int:
+    model:
+      - github.com/99designs/gqlgen/graphql.Int
+      - github.com/99designs/gqlgen/graphql.Int64
+      - github.com/99designs/gqlgen/graphql.Int32
+
+# What should be the name of the resolver interface?
+# This is the glue code that connects resolvers to business logic
+struct_tag: json
+
+# Autobind tells gqlgen to search for any models in these packages
+autobind:
+  - github.com/narayan/starwars-search-server/internal/api/graphql
+
